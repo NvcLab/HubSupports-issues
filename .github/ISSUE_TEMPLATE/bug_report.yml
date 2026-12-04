@@ -1,0 +1,95 @@
+name: Bug Report / Сообщить об ошибке
+description: Report a bug or unexpected behavior in HubSupports / Сообщить о баге или некорректной работе
+title: "[Bug]: "
+labels:
+  - bug
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **HubSupports**! You can write in **English or Russian**.
+        Please **remove any bot tokens, API keys, passwords, or private user data** before submitting.
+
+        Спасибо за помощь в улучшении **HubSupports**! Писать можно на **русском или английском**.
+        Пожалуйста, **удалите токены ботов, API-ключи, пароли и личные данные** перед отправкой.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component / Затронутый компонент
+      description: Where did the issue occur? / Где возникла проблема?
+      options:
+        - Telegram Bot / Telegram-бот
+        - Operator Web Dashboard / Веб-панель оператора
+        - Telegram Mini App
+        - Web Widget / Веб-виджет
+        - Billing (TON / Telegram Stars) / Биллинг
+        - Localization (EN / RU / UK) / Переводы и локализация
+        - Other / Другое
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description / Описание проблемы
+      description: Briefly describe what happened. / Кратко опишите, что произошло.
+      placeholder: What went wrong? / Что пошло не так?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / Шаги воспроизведения
+      description: Step-by-step instructions to reproduce the issue. / Пошагово опишите, как повторить проблему.
+      placeholder: |
+        1. Open ...
+        2. Click on ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior / Ожидаемое поведение
+      description: What did you expect to happen? / Что должно было произойти?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior / Фактическое поведение
+      description: What actually happened instead? / Что произошло на самом деле?
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / Окружение
+      description: OS, browser or Telegram client version, and app version (if known). / ОС, браузер или клиент Telegram, версия приложения (если известна).
+      placeholder: "e.g. iOS 18, Telegram 11.x / Chrome 131 on macOS"
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, Videos, or Logs / Скриншоты, видео или логи
+      description: Drag and drop screenshots or paste sanitized error messages (no secrets). / Приложите скриншоты или текст ошибки (без секретов).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist / Чеклист
+      options:
+        - label: I searched existing issues and didn't find a duplicate / Я проверил существующие задачи, дубликата нет
+          required: true
+        - label: I removed all tokens, passwords, and private user data / Я удалил токены, пароли и персональные данные
+          required: true

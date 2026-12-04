@@ -1,0 +1,53 @@
+name: Feature Request / Предложить улучшение
+description: Suggest a new feature or enhancement for HubSupports / Предложить новую функцию или доработку
+title: "[Feature]: "
+labels:
+  - enhancement
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **HubSupports** better? You can write in **English or Russian**.
+
+        Есть идея, как сделать **HubSupports** лучше? Писать можно на **русском или английском**.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component / Компонент
+      description: Which part of HubSupports does this apply to? / К какой части HubSupports относится предложение?
+      options:
+        - Telegram Bot / Telegram-бот
+        - Operator Web Dashboard / Веб-панель оператора
+        - Telegram Mini App
+        - Web Widget / Веб-виджет
+        - Billing (TON / Telegram Stars) / Биллинг
+        - Localization (EN / RU / UK) / Переводы и локализация
+        - General / Общее
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case / Проблема или сценарий использования
+      description: What problem does this solve or what workflow would it improve? / Какую задачу это решает или какой сценарий улучшит?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution / Предлагаемое решение
+      description: Describe how you envision this feature working. / Опишите, как должна работать эта функция.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context / Дополнительный контекст
+      description: Examples, mockups, screenshots, or alternatives you considered. / Примеры, макеты, скриншоты или альтернативы.
+    validations:
+      required: false

@@ -1,0 +1,44 @@
+name: Close Pull Requests
+
+on:
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment and close PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = [
+              "Thank you for your interest in **HubSupports**!",
+              "",
+              "This repository is a public issue tracker only — the source code is maintained privately, so Pull Requests are automatically closed.",
+              "If you'd like to report a bug or suggest an improvement, please open an [Issue](https://github.com/NvcLab/HubSupports-issues/issues/new/choose).",
+              "",
+              "---",
+              "",
+              "Спасибо за интерес к **HubSupports**!",
+              "",
+              "Этот репозиторий используется только как публичный трекер задач — исходный код ведётся приватно, поэтому Pull Requests закрываются автоматически.",
+              "Чтобы сообщить об ошибке или предложить улучшение, пожалуйста, создайте [Issue](https://github.com/NvcLab/HubSupports-issues/issues/new/choose)."
+            ].join("\n");
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+
+            await github.rest.pulls.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+              state: "closed",
+            });

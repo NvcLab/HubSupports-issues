@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability / Уязвимость безопасности
+    url: https://github.com/NvcLab/HubSupports-issues/blob/main/SECURITY.md
+    about: Do not report security vulnerabilities publicly. Read our Security Policy. / Не публикуйте уязвимости открыто — см. политику безопасности.
