@@ -33,7 +33,11 @@ Welcome to the official public issue tracker for **[HubSupports](https://hs.nvcl
 
 ### Security Vulnerabilities
 
-Please **do not** report security vulnerabilities in public issues. See [SECURITY.md](SECURITY.md) for private disclosure instructions.
+Please **do not** report security vulnerabilities in public issues. Report them privately via [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — see [SECURITY.md](SECURITY.md) for details.
+
+### Contact & Support
+
+For direct support, account questions, or private inquiries, reach out to our Telegram bot: [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
 
 ### Pull Requests
 
@@ -67,7 +71,11 @@ This repository does not host source code, so Pull Requests are automatically cl
 
 ### Уязвимости безопасности
 
-Пожалуйста, **не публикуйте** сообщения об уязвимостях в открытых Issues. Инструкция по безопасному уведомлению находится в [SECURITY.md](SECURITY.md).
+Пожалуйста, **не публикуйте** сообщения об уязвимостях в открытых Issues. Передайте информацию приватно через [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — подробнее в [SECURITY.md](SECURITY.md).
+
+### Связь и поддержка
+
+Для прямой связи, вопросов по аккаунту или приватных обращений используйте нашего Telegram-бота: [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
 
 ### Pull Requests
 
